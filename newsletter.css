@@ -1,0 +1,65 @@
+*{
+    box-sizing: border-box;
+    margin: 5px;
+    padding: 0px;
+}
+body{
+    background-color: #000000;
+    height: 100vh;
+    /* justify-content: center; */
+    
+
+}
+.parent-container{
+    height: 100%;
+display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 800px;
+    background-color:#ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* flex-wrap: wrap; */
+}
+.card1{
+    width:400px;
+    display: flex;
+    flex-direction: column;
+    
+}
+.heading{
+    font-size: larger;
+    margin: 5px;
+}
+.function{
+   display: flex;
+   flex-direction: column;
+   flex-wrap: wrap;
+    
+}
+.email{
+     display: flex;
+    flex-direction: column; 
+}
+#input-email{
+ padding:10px;
+ height: 50px;
+ border-radius: 5px;
+}
+.newsletter{
+   width:350px;
+   height: 400px;
+}
+.button{
+    background-color: #1c1c3e;
+    color: #ffffff;
+    width: 400px;
+    height: 50px;
+    border-radius: 10px;
+    align-items: center;
+    font-size: large;
+    font-weight: bold;
+}
